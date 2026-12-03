@@ -1,10 +1,10 @@
 
 
-                               term  ::=  "𝘰𝘱𝘦𝘳𝘢𝘵𝘪𝘰𝘯" "𝘰𝘧" argument
+                               term  ::=  ( "𝘦_" | "∘_" )<NO_WHITESPACE>argument    (20)
 
-                                       |  "𝘪𝘥𝘦𝘯𝘵𝘪𝘵𝘺" "𝘦𝘭𝘦𝘮𝘦𝘯𝘵" "𝘰𝘧" argument
+                                       |  "𝘪𝘥𝘦𝘯𝘵𝘪𝘵𝘺" "𝘦𝘭𝘦𝘮𝘦𝘯𝘵" "𝘰𝘧" ` argument      (21)
 
-                                       |  ( "𝘦_" | "∘_" )<NO_WHITESPACE>argument     (3)
+                                       |  "𝘰𝘱𝘦𝘳𝘢𝘵𝘪𝘰𝘯" "𝘰𝘧" ` argument               (21)
 
                                        ;
 

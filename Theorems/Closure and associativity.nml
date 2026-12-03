@@ -27,10 +27,10 @@ Theorem (GroupsAreAssociative)
     h is an 𝘦𝘭𝘦𝘮𝘦𝘯𝘵 𝘰𝘧 𝒢
     o is an 𝘰𝘱𝘦𝘳𝘢𝘵𝘪𝘰𝘯 𝘰𝘧 𝒢
   Then
-    h`o`(g`o`f) = (h`o`g)`o`f = h`o`g`o`f
+    h`o`(g`o`f) = (h`o`g)`o`f
   Proof
     o is an 𝘰𝘱𝘦𝘳𝘢𝘵𝘪𝘰𝘯 𝘰𝘧 𝒢 𝗂𝖿𝖿 ([𝒢, o] satisfies GroupClosure ∧ [𝒢, o] satisfies GroupAssociativity) by GroupOperation
     [𝒢, o] satisfies GroupClosure ∧ [𝒢, o] satisfies GroupAssociativity by BiconditionalImplicationRightElimination
     [𝒢, o] satisfies GroupAssociativity by ConjunctionRightElimination
     Therefore
-      h`o`(g`o`f) = (h`o`g)`o`f = h`o`g`o`f because [𝒢, o] satisfies GroupAssociativity
+      h`o`(g`o`f) = (h`o`g)`o`f because [𝒢, o] satisfies GroupAssociativity

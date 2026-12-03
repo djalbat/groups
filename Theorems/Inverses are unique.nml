@@ -29,8 +29,7 @@ Theorem (GroupInversesAreUnique)
     g2 is an 𝘦𝘭𝘦𝘮𝘦𝘯𝘵 𝘰𝘧 𝒢 by GroupInversesAreElements
     g2`o`e = g2 = e`o`g2 by GroupCompositionWithIdentityElements
     g2`o`e = g2 by DoubleEqualityLeftElimination
-    g2`o`(f`o`g1) = (g2`o`f)`o`g1 = g2`o`f`o`g1 by GroupsAreAssociative
-    g2`o`(f`o`g1) = (g2`o`f)`o`g1 by DoubleEqualityLeftElimination
+    g2`o`(f`o`g1) = (g2`o`f)`o`g1 by GroupsAreAssociative
     g1 = (g2`o`f)`o`g1
     g1 = g2`o`(f`o`g1)
     g1 = g2`o`e
